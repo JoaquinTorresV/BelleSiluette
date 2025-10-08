@@ -4,7 +4,7 @@ import React from 'react';
 
 export default function Hero() {
   const handleAgendarCita = () => {
-    window.open('https://wa.me/1234567890?text=Hola, quiero agendar una cita', '_blank');
+    window.open('https://wa.me/56936299090?text=Hola, quiero agendar una cita', '_blank');
   };
 
   const scrollToServicios = () => {

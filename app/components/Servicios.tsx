@@ -87,7 +87,7 @@ export default function Servicios() {
   ];
 
   const handleAgendarServicio = (servicio: string) => {
-    window.open(`https://wa.me/1234567890?text=Hola, quiero agendar: ${servicio}`, '_blank');
+    window.open(`https://wa.me/56936299090?text=Hola, quiero agendar: ${servicio}`, '_blank');
   };
 
   const serviciosFemeninos = servicios.filter(s => s.categoria === 'femenino');

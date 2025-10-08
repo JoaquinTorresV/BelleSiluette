@@ -14,7 +14,7 @@ export default function Navbar() {
   };
 
   const handleAgendarCita = () => {
-    window.open('https://wa.me/1234567890?text=Hola, quiero agendar una cita en Belle Siluette', '_blank');
+    window.open('https://wa.me/56936299090?text=Hola, quiero agendar una cita en Belle Siluette', '_blank');
   };
 
   return (
