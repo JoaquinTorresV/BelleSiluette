@@ -37,7 +37,7 @@ export default function Hero() {
           {/* Título principal - MEJOR SPACING */}
           <div className="space-y-8">
             <h1 className="text-6xl lg:text-8xl font-light text-stone-800 leading-tight tracking-wider">
-              <span className="block mb-4">Bella</span>
+              <span className="block mb-4">Belle</span>
               <span className="font-medium text-amber-600 block">Siluette</span>
             </h1>
             
@@ -91,17 +91,14 @@ export default function Hero() {
         {/* Imagen derecha - MÁS SEPARADA */}
         <div className="relative lg:pl-8">
           <div className="relative z-10">
-            {/* Placeholder para imagen principal */}
+            {/* Imagen principal del salón */}
             <div className="aspect-[4/5] bg-gradient-to-br from-amber-100 to-stone-200 rounded-3xl shadow-2xl overflow-hidden">
-              <div className="w-full h-full flex items-center justify-center text-stone-600">
-                <div className="text-center">
-                  <div className="text-8xl mb-6">✨</div>
-                  <div className="text-2xl font-medium tracking-wide mb-2">Imagen Principal</div>
-                  <div className="text-lg text-stone-500 tracking-wide">del Salón</div>
-                </div>
-              </div>
+              <img
+                src="/prueba1.jpg"
+                alt="Imagen principal Bella Siluette"
+                className="w-full h-full object-cover"
+              />
             </div>
-            
             {/* Card flotante - MÁS SEPARADA */}
             <div className="absolute -bottom-8 -left-8 bg-white/95 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-stone-100">
               <div className="flex items-center gap-4 mb-3">

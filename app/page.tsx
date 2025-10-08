@@ -10,8 +10,8 @@ export default function Home() {
       <Navbar />
       <main className="w-full">
         <Hero />
-        <Servicios />
         <Promociones />
+        <Servicios />
         <Contacto />
       </main>
     </div>

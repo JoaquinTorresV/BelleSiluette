@@ -255,17 +255,16 @@ export default function Promociones() {
               
               <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
                 <button
-                  onClick={() => handleAgendarPromocion("Experiencia Completa Femenina")}
+                  onClick={() => handleAgendarPromocion("Pack Premium Dama")}
                   className="px-10 py-4 bg-rose-600 hover:bg-rose-700 text-white rounded-2xl font-medium tracking-wide transition-all duration-300 hover:shadow-xl hover:scale-105"
                 >
-                  Experiencia Femenina
+                  Pack Premium Dama
                 </button>
-                
                 <button
-                  onClick={() => handleAgendarPromocion("Experiencia Completa Masculina")}
+                  onClick={() => handleAgendarPromocion("Pack Premium Varón")}
                   className="px-10 py-4 bg-amber-600 hover:bg-amber-700 text-white rounded-2xl font-medium tracking-wide transition-all duration-300 hover:shadow-xl hover:scale-105"
                 >
-                  Experiencia Masculina
+                  Pack Premium Varón
                 </button>
               </div>
               

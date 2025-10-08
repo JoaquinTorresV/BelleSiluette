@@ -156,54 +156,31 @@ export default function Contacto() {
               <div className="absolute bottom-0 left-0 w-48 h-48 bg-white/5 rounded-full translate-y-24 -translate-x-24"></div>
               
               <div className="relative z-10 text-center">
-                <div className="w-20 h-20 bg-amber-600/20 rounded-2xl flex items-center justify-center mx-auto mb-8">
-                  <svg className="w-10 h-10 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3a4 4 0 118 0v4m-4 8.5h.01M12 12h.01M16 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                  </svg>
-                </div>
-                
                 <h3 className="text-3xl lg:text-4xl font-light mb-6 tracking-tight">
                   Reserva tu
                   <br />
                   <span className="font-medium text-amber-400">experiencia</span>
                 </h3>
-                
                 <p className="text-lg font-light text-stone-300 mb-10 leading-relaxed">
                   Agenda tu cita y descubre por qué somos la elección preferida para transformaciones de belleza excepcionales
                 </p>
-                
                 <button
                   onClick={handleAgendarCita}
                   className="w-full px-8 py-5 bg-amber-600 hover:bg-amber-700 text-white rounded-2xl font-medium tracking-wide transition-all duration-300 hover:shadow-2xl hover:scale-105 text-lg mb-8"
                 >
                   Agendar Mi Cita Ahora
                 </button>
-
-                {/* Stats */}
-                <div className="grid grid-cols-2 gap-6 mb-8">
-                  <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                    <div className="text-2xl font-light text-amber-400 mb-2">50%</div>
-                    <div className="text-sm text-stone-300 font-light">Descuento Especial</div>
-                  </div>
-                  <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                    <div className="text-2xl font-light text-amber-400 mb-2">24h</div>
-                    <div className="text-sm text-stone-300 font-light">Confirmación</div>
-                  </div>
-                </div>
-
-                {/* Beneficios */}
-                <div className="space-y-4 text-left">
-                  {[
-                    'Confirmación automática por WhatsApp',
-                    'Recordatorio 24 horas antes',
-                    'Cancelación gratuita hasta 2 horas antes',
-                    'Consulta personalizada gratuita'
-                  ].map((benefit, index) => (
-                    <div key={index} className="flex items-center gap-3">
-                      <div className="w-2 h-2 bg-amber-400 rounded-full flex-shrink-0"></div>
-                      <span className="text-stone-300 font-light text-sm">{benefit}</span>
-                    </div>
-                  ))}
+                {/* Mapa de Google Maps */}
+                <div className="mt-8 rounded-2xl overflow-hidden shadow-lg border border-stone-700">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.726073964624!2d-70.6578158!3d-33.4425004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5a8a67823cb%3A0x2c53fc421a3e79bd!2sSan%20Mart%C3%ADn%20106%2C%207500945%20Santiago%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses!2scl!4v1695930000000!5m2!1ses!2scl"
+                    width="100%"
+                    height="300"
+                    style={{ border: 0 }}
+                    allowFullScreen={true}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  ></iframe>
                 </div>
               </div>
             </div>

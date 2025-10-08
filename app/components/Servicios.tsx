@@ -156,17 +156,9 @@ export default function Servicios() {
 
                   {/* Precios */}
                   <div className="mb-8">
-                    <div className="flex items-baseline gap-3 mb-2">
-                      <span className="text-3xl font-light text-stone-800">
-                        ${servicio.precio}
-                      </span>
-                      <span className="text-lg text-stone-400 line-through font-light">
-                        ${servicio.precioOriginal}
-                      </span>
-                    </div>
-                    <div className="text-sm text-rose-600 font-medium">
-                      50% de descuento
-                    </div>
+                    <span className="text-3xl font-light text-stone-800">
+                      ${servicio.precio}
+                    </span>
                   </div>
 
                   {/* Botón */}
@@ -221,17 +213,9 @@ export default function Servicios() {
 
                   {/* Precios */}
                   <div className="mb-8">
-                    <div className="flex items-baseline gap-3 mb-2">
-                      <span className="text-3xl font-light text-stone-800">
-                        ${servicio.precio}
-                      </span>
-                      <span className="text-lg text-stone-400 line-through font-light">
-                        ${servicio.precioOriginal}
-                      </span>
-                    </div>
-                    <div className="text-sm text-amber-600 font-medium">
-                      50% de descuento
-                    </div>
+                    <span className="text-3xl font-light text-stone-800">
+                      ${servicio.precio}
+                    </span>
                   </div>
 
                   {/* Botón */}
