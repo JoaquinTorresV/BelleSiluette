@@ -21,13 +21,12 @@ export default function Promociones() {
       id: 'femenino',
       categoria: 'femenino',
       titulo: 'Pack Premium Dama',
-      descripcion: 'Disfruta de un paquete completo para dama que incluye corte, masaje capilar, lavado, brushing y masaje corporal.',
+      descripcion: 'Disfruta de un paquete completo para dama que incluye corte, masaje capilar, lavado, brushing.',
       servicios: [
         'Corte Dama Premium',
         'Masaje Dama',
         'Lavado',
         'Brushing',
-        'Masaje Corporal'
       ],
       precioFinal: '25,000',
       precioOriginal: '35,000',

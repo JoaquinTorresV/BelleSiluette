@@ -74,7 +74,7 @@ export default function Hero() {
               </div>
             </div>
             <div className="text-center sm:text-left">
-              <div className="text-3xl font-light text-stone-800 tracking-wide">5★</div>
+              <div className="text-3xl font-light text-stone-800 tracking-wide">4.8★</div>
               <div className="text-sm text-stone-600 tracking-widest uppercase mt-2">
                 Calificación Promedio
               </div>

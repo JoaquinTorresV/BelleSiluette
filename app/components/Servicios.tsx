@@ -4,8 +4,6 @@ interface Servicio {
   id: number;
   nombre: string;
   descripcion: string;
-  precio: string;
-  precioOriginal: string;
   duracion: string;
   categoria: 'femenino' | 'masculino';
 }
@@ -16,8 +14,6 @@ export default function Servicios() {
       id: 1,
       nombre: "Corte Dama Premium",
       descripcion: "Corte de cabello dama, con asesoria de imagen y cierre tecnico.",
-      precio: "7,500",
-      precioOriginal: "14,500",
       duracion: "20 min",
       categoria: "femenino"
     },
@@ -25,8 +21,6 @@ export default function Servicios() {
       id: 2,
       nombre: "Masaje Dama",
       descripcion: "Masaje capilar con ampolla o masara hidratante.",
-      precio: "10,000",
-      precioOriginal: "20,000",
       duracion: "20 min",
       categoria: "femenino"
     },
@@ -34,8 +28,6 @@ export default function Servicios() {
       id: 3,
       nombre: "Lavado",
       descripcion: "Lavado capilar, limpieza profunda",
-      precio: "2,500",
-      precioOriginal: "4,500",
       duracion: "10 min",
       categoria: "femenino"
     },
@@ -43,8 +35,6 @@ export default function Servicios() {
       id: 4,
       nombre: "Brushing",
       descripcion: "Secado, tecnica profesional entrega volumen, brillo y movimiento.",
-      precio: "5,000",
-      precioOriginal: "10,000",
       duracion: "10 min",
       categoria: "femenino"
     },
@@ -52,8 +42,6 @@ export default function Servicios() {
       id: 5,
       nombre: "Corte Varon Premium",
       descripcion: "Corte de cabello varon, asesoria de imagen y aplicacion de productos profesionales.",
-      precio: "10,000",
-      precioOriginal: "20,000",
       duracion: "25 min",
       categoria: "masculino"
     },
@@ -61,8 +49,6 @@ export default function Servicios() {
       id: 6,
       nombre: "Exfoliacion Facial",
       descripcion: "Exfoliacion facial con productos profesionales",
-      precio: "5,000",
-      precioOriginal: "10,000",
       duracion: "10 min",
       categoria: "masculino"
     },
@@ -70,8 +56,6 @@ export default function Servicios() {
       id: 7,
       nombre: "Toalla Caliente",
       descripcion: "Toalla caliente clasica para abrir poros antes del afeitado",
-      precio: "3,000",
-      precioOriginal: "6,000",
       duracion: "10 min",
       categoria: "masculino"
     },
@@ -79,8 +63,6 @@ export default function Servicios() {
       id: 8,
       nombre: "Barba",
       descripcion: "Afeitado clasico con navaja y cierre tecnico de poros",
-      precio: "9,990",
-      precioOriginal: "18,990",
       duracion: "15 min",
       categoria: "masculino"
     }
@@ -154,12 +136,7 @@ export default function Servicios() {
                     </p>
                   </div>
 
-                  {/* Precios */}
-                  <div className="mb-8">
-                    <span className="text-3xl font-light text-stone-800">
-                      ${servicio.precio}
-                    </span>
-                  </div>
+                  {/* Precios eliminados por solicitud */}
 
                   {/* Botón */}
                   <button
@@ -211,12 +188,7 @@ export default function Servicios() {
                     </p>
                   </div>
 
-                  {/* Precios */}
-                  <div className="mb-8">
-                    <span className="text-3xl font-light text-stone-800">
-                      ${servicio.precio}
-                    </span>
-                  </div>
+                  {/* Precios eliminados por solicitud */}
 
                   {/* Botón */}
                   <button
