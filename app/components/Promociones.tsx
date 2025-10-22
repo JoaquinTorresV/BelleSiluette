@@ -13,7 +13,7 @@ interface Promocion {
 
 export default function Promociones() {
   const handleAgendarPromocion = (promocion: string) => {
-    window.open(`https://wa.me/56936299090?text=Hola, quiero agendar: ${promocion}`, '_blank');
+    window.open(`https://wa.me/56999448248?text=Hola, quiero agendar: ${promocion}`, '_blank');
   };
 
   const promociones: Promocion[] = [

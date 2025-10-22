@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bella Siluette",
+  title: "Belle Siluette",
   description: "Salón de belleza premium - Bella Siluette",
   icons: [
     { rel: 'icon', url: '/logo.jpg' },

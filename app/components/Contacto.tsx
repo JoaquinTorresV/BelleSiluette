@@ -2,11 +2,11 @@
 
 export default function Contacto() {
   const handleAgendarCita = () => {
-    window.open('https://wa.me/56936299090?text=Hola, quiero agendar una cita en Bella Siluette', '_blank');
+    window.open('https://wa.me/56999448248?text=Hola, quiero agendar una cita en Bella Siluette', '_blank');
   };
 
   const handleWhatsApp = () => {
-    window.open('https://wa.me/56936299090?text=Hola, tengo una consulta sobre Bella Siluette', '_blank');
+    window.open('https://wa.me/56999448248?text=Hola, tengo una consulta sobre Bella Siluette', '_blank');
   };
 
   const handleInstagram = () => {
@@ -34,7 +34,7 @@ export default function Contacto() {
     },
     {
       title: 'Contacto Directo',
-      content: '+56936299090',
+      content: '+56999448248',
       action: handleWhatsApp,
       actionText: 'Contactar por WhatsApp'
     }
