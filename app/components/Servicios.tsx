@@ -9,6 +9,16 @@ interface Servicio {
 }
 
 export default function Servicios() {
+  const trackAndOpenWhatsApp = (url: string, label?: string) => {
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        (window as any).fbq('track', 'Contact', { method: 'WhatsApp', label: label || url });
+      }
+    } catch (e) {
+      // ignore
+    }
+    window.open(url, '_blank');
+  };
   const servicios: Servicio[] = [
     {
       id: 1,
@@ -69,7 +79,7 @@ export default function Servicios() {
   ];
 
   const handleAgendarServicio = (servicio: string) => {
-    window.open(`https://wa.me/56999448248?text=Hola, quiero agendar: ${servicio}`, '_blank');
+    trackAndOpenWhatsApp(`https://wa.me/56999448248?text=Hola, quiero agendar: ${servicio}`, servicio);
   };
 
   const serviciosFemeninos = servicios.filter(s => s.categoria === 'femenino');
@@ -140,7 +150,7 @@ export default function Servicios() {
 
                   {/* Botón */}
                   <button
-                    onClick={() => handleAgendarServicio(servicio.nombre)}
+                      onClick={() => handleAgendarServicio(servicio.nombre)}
                     className="w-full py-4 border-2 border-stone-200 text-stone-700 rounded-full font-medium tracking-wide hover:border-rose-300 hover:text-rose-600 transition-all duration-300 group-hover:bg-white"
                   >
                     Reservar Ahora
@@ -223,7 +233,7 @@ export default function Servicios() {
               </p>
               
               <button
-                onClick={() => window.open('https://wa.me/1234567890?text=Hola, quiero una consulta personalizada', '_blank')}
+                onClick={() => trackAndOpenWhatsApp('https://wa.me/56999448248?text=Hola, quiero una consulta personalizada', 'Consulta Personalizada')}
                 className="inline-flex items-center px-10 py-4 bg-white text-stone-800 rounded-full font-medium tracking-wide hover:bg-stone-100 transition-all duration-300 hover:shadow-xl hover:scale-105"
               >
                 <span className="mr-3">Consulta Personalizada</span>

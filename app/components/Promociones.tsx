@@ -12,8 +12,18 @@ interface Promocion {
 }
 
 export default function Promociones() {
+  const trackAndOpenWhatsApp = (url: string, label?: string) => {
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        (window as any).fbq('track', 'Contact', { method: 'WhatsApp', label: label || url });
+      }
+    } catch (e) {
+      // ignore
+    }
+    window.open(url, '_blank');
+  };
   const handleAgendarPromocion = (promocion: string) => {
-    window.open(`https://wa.me/56999448248?text=Hola, quiero agendar: ${promocion}`, '_blank');
+  trackAndOpenWhatsApp(`https://wa.me/56999448248?text=Hola, quiero agendar: ${promocion}`, promocion);
   };
 
   const promociones: Promocion[] = [

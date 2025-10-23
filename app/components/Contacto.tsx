@@ -1,12 +1,23 @@
 'use client';
 
 export default function Contacto() {
+  const trackAndOpenWhatsApp = (url: string, label?: string) => {
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        (window as any).fbq('track', 'Contact', { method: 'WhatsApp', label: label || url });
+      }
+    } catch (e) {
+      // ignore
+    }
+    window.open(url, '_blank');
+  };
+
   const handleAgendarCita = () => {
-    window.open('https://wa.me/56999448248?text=Hola, quiero agendar una cita en Bella Siluette', '_blank');
+    trackAndOpenWhatsApp('https://wa.me/56999448248?text=Hola, quiero agendar una cita en Bella Siluette', 'Agendar Cita');
   };
 
   const handleWhatsApp = () => {
-    window.open('https://wa.me/56999448248?text=Hola, tengo una consulta sobre Bella Siluette', '_blank');
+    trackAndOpenWhatsApp('https://wa.me/56999448248?text=Hola, tengo una consulta sobre Bella Siluette', 'Consulta General');
   };
 
   const handleInstagram = () => {

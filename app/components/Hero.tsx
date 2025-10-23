@@ -4,6 +4,13 @@ import React from 'react';
 
 export default function Hero() {
   const handleAgendarCita = () => {
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        (window as any).fbq('track', 'Contact', { method: 'WhatsApp', label: 'Hero CTA' });
+      }
+    } catch (e) {
+      // ignore
+    }
     window.open('https://wa.me/56999448248?text=Hola, quiero agendar una cita', '_blank');
   };
 

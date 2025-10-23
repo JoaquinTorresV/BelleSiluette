@@ -14,6 +14,13 @@ export default function Navbar() {
   };
 
   const handleAgendarCita = () => {
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        (window as any).fbq('track', 'Contact', { method: 'WhatsApp', label: 'Navbar Agendar' });
+      }
+    } catch (e) {
+      // ignore
+    }
     window.open('https://wa.me/56999448248?text=Hola, quiero agendar una cita en Belle Siluette', '_blank');
   };
 
